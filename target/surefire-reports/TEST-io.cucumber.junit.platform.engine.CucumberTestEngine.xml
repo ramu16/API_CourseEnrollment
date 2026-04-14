@@ -1,0 +1,681 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="io.cucumber.junit.platform.engine.CucumberTestEngine" time="156.049" tests="46" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="21"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="D:\API\target\test-classes;D:\API\target\classes;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\rpanjala\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar;C:\Users\rpanjala\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\rpanjala\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\rpanjala\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\rpanjala\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\rpanjala\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\rpanjala\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\rpanjala\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\rpanjala\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\rpanjala\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar;C:\Users\rpanjala\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar;C:\Users\rpanjala\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar;C:\Users\rpanjala\.m2\repository\org\apache\logging\log4j\log4j-core\2.24.3\log4j-core-2.24.3.jar;C:\Users\rpanjala\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\rpanjala\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.24.3\log4j-slf4j2-impl-2.24.3.jar;C:\Users\rpanjala\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-junit5\2.29.1\allure-junit5-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-junit-platform\2.29.1\allure-junit-platform-2.29.1.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.3\junit-platform-launcher-1.10.3.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-test-filter\2.29.1\allure-test-filter-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-rest-assured\2.29.1\allure-rest-assured-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-attachments\2.29.1\allure-attachments-2.29.1.jar;C:\Users\rpanjala\.m2\repository\org\freemarker\freemarker\2.3.33\freemarker-2.3.33.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.29.1\allure-cucumber7-jvm-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-java-commons\2.29.1\allure-java-commons-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-model\2.29.1\allure-model-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\rpanjala\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.20.1\cucumber-junit-platform-engine-7.20.1.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-engine\1.11.2\junit-platform-engine-1.11.2.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\rpanjala\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite\1.11.4\junit-platform-suite-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite-api\1.11.4\junit-platform-suite-api-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.11.4\junit-platform-suite-engine-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.11.4\junit-platform-suite-commons-1.11.4.jar;"/>
+    <property name="java.vm.vendor" value="Microsoft"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://www.microsoft.com"/>
+    <property name="user.timezone" value="Europe/London"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="java.vm.specification.version" value="21"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="GB"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Microsoft\jdk-21.0.10.7-hotspot\bin"/>
+    <property name="sun.java.command" value="C:\Users\rpanjala\AppData\Local\Temp\surefire14003688760623655510\surefirebooter-20260413195923804_3.jar C:\Users\rpanjala\AppData\Local\Temp\surefire14003688760623655510 2026-04-13T19-59-23_674-jvmRun1 surefire-20260413195923804_1tmp surefire_0-20260413195923804_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="D:\API\target\test-classes;D:\API\target\classes;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter\5.11.4\junit-jupiter-5.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.11.4\junit-jupiter-api-5.11.4.jar;C:\Users\rpanjala\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-commons\1.11.4\junit-platform-commons-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.11.4\junit-jupiter-params-5.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.11.4\junit-jupiter-engine-5.11.4.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\rest-assured\5.5.1\rest-assured-5.5.1.jar;C:\Users\rpanjala\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\rpanjala\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\rpanjala\.m2\repository\org\apache\httpcomponents\httpclient\4.5.13\httpclient-4.5.13.jar;C:\Users\rpanjala\.m2\repository\org\apache\httpcomponents\httpcore\4.4.13\httpcore-4.4.13.jar;C:\Users\rpanjala\.m2\repository\commons-logging\commons-logging\1.2\commons-logging-1.2.jar;C:\Users\rpanjala\.m2\repository\commons-codec\commons-codec\1.11\commons-codec-1.11.jar;C:\Users\rpanjala\.m2\repository\org\apache\httpcomponents\httpmime\4.5.13\httpmime-4.5.13.jar;C:\Users\rpanjala\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\rpanjala\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\json-path\5.5.1\json-path-5.5.1.jar;C:\Users\rpanjala\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\rest-assured-common\5.5.1\rest-assured-common-5.5.1.jar;C:\Users\rpanjala\.m2\repository\io\rest-assured\xml-path\5.5.1\xml-path-5.5.1.jar;C:\Users\rpanjala\.m2\repository\org\apache\commons\commons-lang3\3.16.0\commons-lang3-3.16.0.jar;C:\Users\rpanjala\.m2\repository\org\apache\logging\log4j\log4j-core\2.24.3\log4j-core-2.24.3.jar;C:\Users\rpanjala\.m2\repository\org\apache\logging\log4j\log4j-api\2.24.3\log4j-api-2.24.3.jar;C:\Users\rpanjala\.m2\repository\org\apache\logging\log4j\log4j-slf4j2-impl\2.24.3\log4j-slf4j2-impl-2.24.3.jar;C:\Users\rpanjala\.m2\repository\org\slf4j\slf4j-api\2.0.16\slf4j-api-2.0.16.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-junit5\2.29.1\allure-junit5-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-junit-platform\2.29.1\allure-junit-platform-2.29.1.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.3\junit-platform-launcher-1.10.3.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-test-filter\2.29.1\allure-test-filter-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-rest-assured\2.29.1\allure-rest-assured-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-attachments\2.29.1\allure-attachments-2.29.1.jar;C:\Users\rpanjala\.m2\repository\org\freemarker\freemarker\2.3.33\freemarker-2.3.33.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-cucumber7-jvm\2.29.1\allure-cucumber7-jvm-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-java-commons\2.29.1\allure-java-commons-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\qameta\allure\allure-model\2.29.1\allure-model-2.29.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-java\7.20.1\cucumber-java-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-core\7.20.1\cucumber-core-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-gherkin\7.20.1\cucumber-gherkin-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-gherkin-messages\7.20.1\cucumber-gherkin-messages-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\gherkin\28.0.0\gherkin-28.0.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\messages\24.1.0\messages-24.1.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\testng-xml-formatter\0.2.0\testng-xml-formatter-0.2.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\query\12.2.0\query-12.2.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\tag-expressions\6.1.0\tag-expressions-6.1.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-expressions\17.1.0\cucumber-expressions-17.1.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\datatable\7.20.1\datatable-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-plugin\7.20.1\cucumber-plugin-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\docstring\7.20.1\docstring-7.20.1.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\html-formatter\21.7.0\html-formatter-21.7.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\junit-xml-formatter\0.5.0\junit-xml-formatter-0.5.0.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\ci-environment\10.0.1\ci-environment-10.0.1.jar;C:\Users\rpanjala\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-junit-platform-engine\7.20.1\cucumber-junit-platform-engine-7.20.1.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-engine\1.11.2\junit-platform-engine-1.11.2.jar;C:\Users\rpanjala\.m2\repository\io\cucumber\cucumber-picocontainer\7.20.1\cucumber-picocontainer-7.20.1.jar;C:\Users\rpanjala\.m2\repository\org\picocontainer\picocontainer\2.15\picocontainer-2.15.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite\1.11.4\junit-platform-suite-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite-api\1.11.4\junit-platform-suite-api-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite-engine\1.11.4\junit-platform-suite-engine-1.11.4.jar;C:\Users\rpanjala\.m2\repository\org\junit\platform\junit-platform-suite-commons\1.11.4\junit-platform-suite-commons-1.11.4.jar;"/>
+    <property name="allure.results.directory" value="D:\API\target/allure-results"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\rpanjala"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2026-01-20"/>
+    <property name="java.home" value="C:\Program Files\Microsoft\jdk-21.0.10.7-hotspot"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="D:\API"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\rpanjala\AppData\Local\Temp\surefire14003688760623655510\surefirebooter-20260413195923804_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="21.0.10+7-LTS"/>
+    <property name="user.name" value="rpanjala"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Microsoft-13106404"/>
+    <property name="localRepository" value="C:\Users\rpanjala\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/microsoft/openjdk/issues"/>
+    <property name="java.io.tmpdir" value="C:\Users\rpanjala\AppData\Local\Temp\"/>
+    <property name="java.version" value="21.0.10"/>
+    <property name="user.dir" value="D:\API"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Microsoft\jdk-21.0.10.7-hotspot\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;c:\Users\rpanjala\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\rpanjala\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Users\rpanjala\AppData\Local\Programs\Microsoft VS Code;C:\Program Files\Microsoft\jdk-21.0.10.7-hotspot\bin;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\TortoiseGit\bin;C:\Program Files\nodejs\;C:\Program Files\Docker\Docker\resources\bin;C:\Users\rpanjala\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\rpanjala\AppData\Local\Programs\Python\Python313\;C:\Users\rpanjala\AppData\Local\Programs\Python\Launcher\;C:\Users\rpanjala\AppData\Local\Microsoft\WindowsApps;C:\Users\rpanjala\AppData\Local\Programs\IntelliJ IDEA Community Edition 2025.2\bin;C:\Users\rpanjala\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\rpanjala\Downloads\apache-maven-3.9.11-bin (1)\apache-maven-3.9.11\bin;C:\Users\rpanjala\AppData\Local\Programs\Git\cmd;C:\Users\rpanjala\AppData\Roaming\npm;c:\Users\rpanjala\.vscode\extensions\vscjava.vscode-java-debug-0.58.5\bundled\scripts\noConfigScripts;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Microsoft"/>
+    <property name="java.vm.version" value="21.0.10+7-LTS"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="65.0"/>
+  </properties>
+  <testcase name="Should return all courses" classname="Course Endpoints" time="5.074">
+    <system-out><![CDATA[
+@Course
+Scenario: Should return all courses                     &amp#27;[90m# features/courses.feature:6&amp#27;[0m
+2026-04-13 19:59:27.215 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return all courses | Run ID: 1776106766590_1
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI send a GET request to the all courses endpoint&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.iSendAGETRequestToTheAllCoursesEndpoint()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response body should be a list&amp#27;[0m                &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseBodyShouldBeAList()&amp#27;[0m
+2026-04-13 19:59:31.477 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return all courses - PASSED
+]]></system-out>
+    <system-err><![CDATA[Apr 13, 2026 7:59:26 PM io.cucumber.junit.platform.engine.DiscoverySelectorResolver warnWhenCucumberFeaturesPropertyIsUsed
+WARNING: Discovering tests using the cucumber.features property. Other discovery selectors are ignored!
+
+This is a work around for the limited JUnit 5 support in Maven and Gradle. Please request/upvote/sponsor/ect better support for JUnit 5 discovery selectors. For details see: https://github.com/cucumber/cucumber-jvm/pull/2498
+
+If you are using the JUnit 5 Suite Engine, Platform Launcher API or Console Launcher you should not use this property. Please consult the JUnit 5 documentation on test selection.
+]]></system-err>
+  </testcase>
+  <testcase name="Should create a new course" classname="Course Endpoints" time="3.758">
+    <system-out><![CDATA[
+@Course
+Scenario: Should create a new course                                                      &amp#27;[90m# features/courses.feature:13&amp#27;[0m
+2026-04-13 19:59:31.507 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should create a new course | Run ID: 1776106771504_2
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                                         &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create a course with valid details&amp#27;[0m                                               &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateACourseWithValidDetails()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                                             &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course added successfully"&amp#27;[0m          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"newCourse._id"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m                        &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainThatIsNotNull(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"newCourse.title"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Automated Test Course"&amp#27;[0m      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"newCourse.instructor"&amp#27;[0m&amp#27;[32m equal to the instructor username&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInstructorUsername(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"newCourse.totalCapacity"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m25&amp#27;[0m                   &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInt(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"newCourse.availableSlots"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m25&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInt(java.lang.String,int)&amp#27;[0m
+2026-04-13 19:59:35.242 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d169de67001d49ef119
+2026-04-13 19:59:35.242 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should create a new course - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Create course fails when fields are missing" classname="Course Endpoints" time="1.828">
+    <system-out><![CDATA[
+@Course
+Scenario: Create course fails when fields are missing      &amp#27;[90m# features/courses.feature:24&amp#27;[0m
+2026-04-13 19:59:35.255 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails when fields are missing | Run ID: 1776106775254_3
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create a course with only a title&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateACourseWithOnlyATitle()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m400&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainThatIsNotNull(java.lang.String)&amp#27;[0m
+2026-04-13 19:59:37.068 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails when fields are missing - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Create course fails when start date is after end date" classname="Course Endpoints" time="1.666">
+    <system-out><![CDATA[
+@Course
+Scenario: Create course fails when start date is after end date                         &amp#27;[90m# features/courses.feature:30&amp#27;[0m
+2026-04-13 19:59:37.080 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails when start date is after end date | Run ID: 1776106777079_4
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                                       &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create a course with start date after end date&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateACourseWithStartDateAfterEndDate()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m400&amp#27;[0m                                           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"startDate must be before endDate"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 19:59:38.734 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails when start date is after end date - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Create course fails with duplicate course code" classname="Course Endpoints" time="3.332">
+    <system-out><![CDATA[
+@Course
+Scenario: Create course fails with duplicate course code                          &amp#27;[90m# features/courses.feature:36&amp#27;[0m
+2026-04-13 19:59:38.745 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails with duplicate course code | Run ID: 1776106778744_5
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m                                  &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create another course with the same course code&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateAnotherCourseWithTheSameCourseCode()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m400&amp#27;[0m                                     &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course code already exists"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 19:59:42.065 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d1d9de67001d49ef13a
+2026-04-13 19:59:42.065 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails with duplicate course code - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Should find course by title" classname="Course Endpoints" time="3.357">
+    <system-out><![CDATA[
+@Course
+Scenario: Should find course by title                                       &amp#27;[90m# features/courses.feature:54&amp#27;[0m
+2026-04-13 19:59:42.871 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should find course by title | Run ID: 1776106782870_8
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists with title &amp#27;[0m&amp#27;[32m&amp#27;[1m"Automated Test Course"&amp#27;[0m                    &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsWithTitle(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI search for courses by title &amp#27;[0m&amp#27;[32m&amp#27;[1m"Automated Test Course"&amp#27;[0m                &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iSearchForCoursesByTitle(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                               &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response body should not be empty&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseBodyShouldNotBeEmpty()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe first result should have title containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"Automated Test Course"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theFirstResultShouldHaveTitleContaining(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe first result should have &amp#27;[0m&amp#27;[32m&amp#27;[1m"courseCode"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m            &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theFirstResultShouldHaveFieldThatIsNotNull(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe first result should have &amp#27;[0m&amp#27;[32m&amp#27;[1m"instructor"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m            &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theFirstResultShouldHaveFieldThatIsNotNull(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe first result should have &amp#27;[0m&amp#27;[32m&amp#27;[1m"category"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theFirstResultShouldHaveFieldThatIsNotNull(java.lang.String)&amp#27;[0m
+2026-04-13 19:59:46.217 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d219de67001d49ef151
+2026-04-13 19:59:46.217 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should find course by title - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Should find courses by instructor" classname="Course Endpoints" time="2.827">
+    <system-out><![CDATA[
+@Course
+Scenario: Should find courses by instructor            &amp#27;[90m# features/courses.feature:65&amp#27;[0m
+2026-04-13 19:59:46.227 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should find courses by instructor | Run ID: 1776106786226_9
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m       &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI search for courses by the instructor username&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iSearchForCoursesByTheInstructorUsername()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response body should not be empty&amp#27;[0m            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseBodyShouldNotBeEmpty()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mall results should have the instructor username&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CourseSteps.allResultsShouldHaveTheInstructorUsername()&amp#27;[0m
+2026-04-13 19:59:49.041 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d239de67001d49ef162
+2026-04-13 19:59:49.041 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should find courses by instructor - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Should return course availability" classname="Course Endpoints" time="3.231">
+    <system-out><![CDATA[
+@Course
+Scenario: Should return course availability                                &amp#27;[90m# features/courses.feature:85&amp#27;[0m
+2026-04-13 19:59:49.762 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return course availability | Run ID: 1776106789762_12
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists with capacity &amp#27;[0m&amp#27;[32m&amp#27;[1m25&amp#27;[0m                                     &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsWithCapacity(int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI check availability for the current course code&amp#27;[0m                    &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCheckAvailabilityForTheCurrentCourseCode()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                              &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe availability should show the correct course code&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theAvailabilityShouldShowTheCorrectCourseCode()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"title"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Automated Test Course"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"availableSlots"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m25&amp#27;[0m             &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInt(java.lang.String,int)&amp#27;[0m
+2026-04-13 19:59:52.983 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d279de67001d49ef17d
+2026-04-13 19:59:52.984 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return course availability - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Availability returns 404 for nonexistent course" classname="Course Endpoints" time="0.343">
+    <system-out><![CDATA[
+@Course
+Scenario: Availability returns 404 for nonexistent course             &amp#27;[90m# features/courses.feature:94&amp#27;[0m
+2026-04-13 19:59:52.995 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Availability returns 404 for nonexistent course | Run ID: 1776106792994_13
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI check availability for course code &amp#27;[0m&amp#27;[32m&amp#27;[1m"NONEXISTENT_CODE_XYZ"&amp#27;[0m    &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCheckAvailabilityForCourseCode(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                         &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course not found"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 19:59:53.335 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Availability returns 404 for nonexistent course - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Should update course details" classname="Course Endpoints" time="3.033">
+    <system-out><![CDATA[
+@Course
+Scenario: Should update course details                                             &amp#27;[90m# features/courses.feature:101&amp#27;[0m
+2026-04-13 19:59:53.335 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should update course details | Run ID: 1776106793335_14
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m                                   &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI update the course with new details&amp#27;[0m                                        &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iUpdateTheCourseWithNewDetails()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course updated successfully"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe course title should be updated to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Updated Test Course"&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theCourseTitleShouldBeUpdatedTo(java.lang.String)&amp#27;[0m
+2026-04-13 19:59:56.361 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d2a9de67001d49ef194
+2026-04-13 19:59:56.361 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should update course details - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Should delete course successfully" classname="Course Endpoints" time="2.69">
+    <system-out><![CDATA[
+@Course
+Scenario: Should delete course successfully                                        &amp#27;[90m# features/courses.feature:111&amp#27;[0m
+2026-04-13 19:59:56.371 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should delete course successfully | Run ID: 1776106796370_15
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m                                   &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI delete the course&amp#27;[0m                                                         &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iDeleteTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course deleted successfully"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe course should no longer be available&amp#27;[0m                                     &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theCourseShouldNoLongerBeAvailable()&amp#27;[0m
+2026-04-13 19:59:59.052 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should delete course successfully - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="0.232">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Create course returns 401 with no authentication &amp#27;[90m# features/courses.feature:49&amp#27;[0m
+2026-04-13 19:59:42.079 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course returns 401 with no authentication | Run ID: 1776106782079_6
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create a course without authentication&amp#27;[0m                    &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateACourseWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 19:59:42.300 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course returns 401 with no authentication - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="0.363">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Search returns empty for no match by title    &amp#27;[90m# features/courses.feature:80&amp#27;[0m
+2026-04-13 19:59:49.055 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Search returns empty for no match by title | Run ID: 1776106789054_10
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI search for courses by title &amp#27;[0m&amp#27;[32m&amp#27;[1m"ZZZZZ_NONEXISTENT_COURSE"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iSearchForCoursesByTitle(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                   &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response body should be an empty list&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseBodyShouldBeAnEmptyList()&amp#27;[0m
+2026-04-13 19:59:49.410 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Search returns empty for no match by title - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="3.369">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Update returns 401 without token &amp#27;[90m# features/courses.feature:129&amp#27;[0m
+2026-04-13 19:59:59.060 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 401 without token | Run ID: 1776106799060_16
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m   &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI update the course without authentication&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iUpdateTheCourseWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:02.421 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d309de67001d49ef1ac
+2026-04-13 20:00:02.421 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 401 without token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="4.559">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Update returns 403 for different instructor &amp#27;[90m# features/courses.feature:141&amp#27;[0m
+2026-04-13 20:00:05.048 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 403 for different instructor | Run ID: 1776106805048_18
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m             &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32manother instructor is registered and logged in&amp#27;[0m          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anotherInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe other instructor tries to update the course&amp#27;[0m        &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theOtherInstructorTriesToUpdateTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:09.602 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d369de67001d49ef1be
+2026-04-13 20:00:09.602 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 403 for different instructor - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="3.224">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Update returns 404 for nonexistent course &amp#27;[90m# features/courses.feature:151&amp#27;[0m
+2026-04-13 20:00:14.235 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 404 for nonexistent course | Run ID: 1776106814234_20
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI update a nonexistent course&amp#27;[0m                        &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iUpdateANonexistentCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m               &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:17.453 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 404 for nonexistent course - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="5.984">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Enrol returns 401 without token &amp#27;[90m# features/enrolments.feature:13&amp#27;[0m
+2026-04-13 20:00:19.356 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 401 without token | Run ID: 1776106819355_22
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enrol without authentication&amp#27;[0m             &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iEnrolWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m     &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:25.331 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d469de67001d49ef1fd
+2026-04-13 20:00:25.331 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 401 without token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="7.486">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Drop returns 401 without token &amp#27;[90m# features/enrolments.feature:29&amp#27;[0m
+2026-04-13 20:00:51.026 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 401 without token | Run ID: 1776106851026_28
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is enrolled in a course&amp#27;[0m        &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentIsEnrolledInACourse()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI drop the course without authentication&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iDropTheCourseWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m    &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:58.503 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d669de67001d49ef245
+2026-04-13 20:00:58.504 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 401 without token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="1.811">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Active enrolments returns 404 for nonexistent user     &amp#27;[90m# features/enrolments.feature:48&amp#27;[0m
+2026-04-13 20:01:04.981 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 404 for nonexistent user | Run ID: 1776106864981_31
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is registered and logged in&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aStudentIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request active enrolments for user &amp#27;[0m&amp#27;[32m&amp#27;[1m"nonexistent_user_xyz"&amp#27;[0m       &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestActiveEnrolmentsForUser(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"User does not exist"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:06.782 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 404 for nonexistent user - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="1.361">
+    <system-out><![CDATA[
+@Login
+Scenario Outline: instructor can log in with valid credentials &amp#27;[90m# features/login.feature:12&amp#27;[0m
+2026-04-13 20:01:45.648 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor can log in with valid credentials | Run ID: 1776106905648_39
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma &amp#27;[0m&amp#27;[32m&amp#27;[1m"instructor"&amp#27;[0m&amp#27;[32m account exists&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aRoleAccountExists(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI log in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"instructor"&amp#27;[0m&amp#27;[32m with valid credentials&amp#27;[0m         &amp#27;[90m# com.courseenrollment.steps.LoginSteps.iLogInWithValidCredentials(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"token"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m     &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainThatIsNotNull(java.lang.String)&amp#27;[0m
+2026-04-13 20:01:46.994 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor can log in with valid credentials - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="1.333">
+    <system-out><![CDATA[
+@Login
+Scenario Outline: instructor login fails with wrong password             &amp#27;[90m# features/login.feature:23&amp#27;[0m
+2026-04-13 20:01:48.305 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor login fails with wrong password | Run ID: 1776106908305_41
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma &amp#27;[0m&amp#27;[32m&amp#27;[1m"instructor"&amp#27;[0m&amp#27;[32m account exists&amp#27;[0m                                    &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aRoleAccountExists(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI log in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"instructor"&amp#27;[0m&amp#27;[32m with password &amp#27;[0m&amp#27;[32m&amp#27;[1m"wrongpassword"&amp#27;[0m            &amp#27;[90m# com.courseenrollment.steps.LoginSteps.iLogInWithPassword(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid credentials"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:49.638 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor login fails with wrong password - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.1" classname="Examples" time="0.361">
+    <system-out><![CDATA[
+@Login
+Scenario Outline: instructor login fails with nonexistent user                                    &amp#27;[90m# features/login.feature:33&amp#27;[0m
+2026-04-13 20:01:50.915 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor login fails with nonexistent user | Run ID: 1776106910915_43
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI log in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"instructor"&amp#27;[0m&amp#27;[32m with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"nonexistent_instructor"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"password123"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.LoginSteps.iLogInWithUsernameAndPassword(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                                                     &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid credentials"&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:51.270 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor login fails with nonexistent user - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="0.562">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Create course returns 403 with invalid token &amp#27;[90m# features/courses.feature:50&amp#27;[0m
+2026-04-13 19:59:42.305 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course returns 403 with invalid token | Run ID: 1776106782305_7
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create a course with an invalid token&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateACourseWithAnInvalidToken()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 19:59:42.863 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course returns 403 with invalid token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="0.346">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Search returns empty for no match by instructor      &amp#27;[90m# features/courses.feature:81&amp#27;[0m
+2026-04-13 19:59:49.417 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Search returns empty for no match by instructor | Run ID: 1776106789417_11
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI search for courses by instructor &amp#27;[0m&amp#27;[32m&amp#27;[1m"nonexistent_instructor_xyz"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iSearchForCoursesByInstructor(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response body should be an empty list&amp#27;[0m                        &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseBodyShouldBeAnEmptyList()&amp#27;[0m
+2026-04-13 19:59:49.757 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Search returns empty for no match by instructor - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="2.621">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Delete returns 401 without token &amp#27;[90m# features/courses.feature:130&amp#27;[0m
+2026-04-13 20:00:02.430 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 401 without token | Run ID: 1776106802430_17
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m   &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI delete the course without authentication&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iDeleteTheCourseWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:05.040 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d339de67001d49ef1b5
+2026-04-13 20:00:05.040 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 401 without token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="4.625">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Delete returns 403 for different instructor &amp#27;[90m# features/courses.feature:142&amp#27;[0m
+2026-04-13 20:00:09.610 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 403 for different instructor | Run ID: 1776106809610_19
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m             &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32ma course exists for the current instructor&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CourseSteps.aCourseExistsForTheCurrentInstructor()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32manother instructor is registered and logged in&amp#27;[0m          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anotherInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe other instructor tries to delete the course&amp#27;[0m        &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theOtherInstructorTriesToDeleteTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:14.226 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d3b9de67001d49ef1d1
+2026-04-13 20:00:14.227 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 403 for different instructor - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="1.891">
+    <system-out><![CDATA[
+@Course
+Scenario Outline: Delete returns 404 for nonexistent course &amp#27;[90m# features/courses.feature:152&amp#27;[0m
+2026-04-13 20:00:17.460 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 404 for nonexistent course | Run ID: 1776106817460_21
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI delete a nonexistent course&amp#27;[0m                        &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iDeleteANonexistentCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m               &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:19.339 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 404 for nonexistent course - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="7.78">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Enrol returns 403 with invalid token &amp#27;[90m# features/enrolments.feature:14&amp#27;[0m
+2026-04-13 20:00:25.339 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 403 with invalid token | Run ID: 1776106825339_23
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist&amp#27;[0m                   &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enrol with an invalid token&amp#27;[0m                   &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iEnrolWithAnInvalidToken()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:33.109 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d4d9de67001d49ef209
+2026-04-13 20:00:33.109 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 403 with invalid token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="4.712">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Drop returns 403 with bad token &amp#27;[90m# features/enrolments.feature:30&amp#27;[0m
+2026-04-13 20:00:58.513 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 403 with bad token | Run ID: 1776106858513_29
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is enrolled in a course&amp#27;[0m         &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentIsEnrolledInACourse()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI drop the course with an invalid token&amp#27;[0m    &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iDropTheCourseWithAnInvalidToken()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m     &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:01:03.216 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d6c9de67001d49ef257
+2026-04-13 20:01:03.216 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 403 with bad token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="1.915">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Enrolment history returns 404 for nonexistent user     &amp#27;[90m# features/enrolments.feature:49&amp#27;[0m
+2026-04-13 20:01:06.792 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 404 for nonexistent user | Run ID: 1776106866789_32
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is registered and logged in&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aStudentIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request enrolment history for user &amp#27;[0m&amp#27;[32m&amp#27;[1m"nonexistent_user_xyz"&amp#27;[0m       &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestEnrolmentHistoryForUser(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"User does not exist"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:08.698 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 404 for nonexistent user - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="1.307">
+    <system-out><![CDATA[
+@Login
+Scenario Outline: student can log in with valid credentials &amp#27;[90m# features/login.feature:13&amp#27;[0m
+2026-04-13 20:01:47.001 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student can log in with valid credentials | Run ID: 1776106907001_40
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma &amp#27;[0m&amp#27;[32m&amp#27;[1m"student"&amp#27;[0m&amp#27;[32m account exists&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aRoleAccountExists(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI log in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"student"&amp#27;[0m&amp#27;[32m with valid credentials&amp#27;[0m         &amp#27;[90m# com.courseenrollment.steps.LoginSteps.iLogInWithValidCredentials(java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m               &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"token"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainThatIsNotNull(java.lang.String)&amp#27;[0m
+2026-04-13 20:01:48.301 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student can log in with valid credentials - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="1.277">
+    <system-out><![CDATA[
+@Login
+Scenario Outline: student login fails with wrong password                &amp#27;[90m# features/login.feature:24&amp#27;[0m
+2026-04-13 20:01:49.638 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student login fails with wrong password | Run ID: 1776106909638_42
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma &amp#27;[0m&amp#27;[32m&amp#27;[1m"student"&amp#27;[0m&amp#27;[32m account exists&amp#27;[0m                                       &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aRoleAccountExists(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI log in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"student"&amp#27;[0m&amp#27;[32m with password &amp#27;[0m&amp#27;[32m&amp#27;[1m"wrongpassword"&amp#27;[0m               &amp#27;[90m# com.courseenrollment.steps.LoginSteps.iLogInWithPassword(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid credentials"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:50.915 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student login fails with wrong password - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.2" classname="Examples" time="0.344">
+    <system-out><![CDATA[
+@Login
+Scenario Outline: student login fails with nonexistent user                                 &amp#27;[90m# features/login.feature:34&amp#27;[0m
+2026-04-13 20:01:51.279 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student login fails with nonexistent user | Run ID: 1776106911277_44
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI log in as &amp#27;[0m&amp#27;[32m&amp#27;[1m"student"&amp#27;[0m&amp#27;[32m with username &amp#27;[0m&amp#27;[32m&amp#27;[1m"nonexistent_student"&amp#27;[0m&amp#27;[32m and password &amp#27;[0m&amp#27;[32m&amp#27;[1m"password123"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.LoginSteps.iLogInWithUsernameAndPassword(java.lang.String,java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                                               &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Invalid credentials"&amp#27;[0m                    &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:51.614 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student login fails with nonexistent user - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.3" classname="Examples" time="3.587">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Active enrolments returns 401 without token &amp#27;[90m# features/enrolments.feature:15&amp#27;[0m
+2026-04-13 20:00:33.118 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 401 without token | Run ID: 1776106833118_24
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request active enrolments without authentication&amp#27;[0m     &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestActiveEnrolmentsWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:36.690 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d529de67001d49ef215
+2026-04-13 20:00:36.690 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 401 without token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.4" classname="Examples" time="5.678">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Active enrolments returns 403 with bad token &amp#27;[90m# features/enrolments.feature:16&amp#27;[0m
+2026-04-13 20:00:36.705 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 403 with bad token | Run ID: 1776106836704_25
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist&amp#27;[0m                           &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request active enrolments with an invalid token&amp#27;[0m       &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestActiveEnrolmentsWithAnInvalidToken()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:42.375 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d569de67001d49ef221
+2026-04-13 20:00:42.375 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 403 with bad token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.5" classname="Examples" time="5.047">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Enrolment history returns 401 without token &amp#27;[90m# features/enrolments.feature:17&amp#27;[0m
+2026-04-13 20:00:42.385 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 401 without token | Run ID: 1776106842383_26
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist&amp#27;[0m                          &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request enrolment history without authentication&amp#27;[0m     &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestEnrolmentHistoryWithoutAuthentication()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m401&amp#27;[0m                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:47.419 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d5d9de67001d49ef22d
+2026-04-13 20:00:47.421 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 401 without token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Example #1.6" classname="Examples" time="3.597">
+    <system-out><![CDATA[
+@Enrolment
+Scenario Outline: Enrolment history returns 403 with bad token &amp#27;[90m# features/enrolments.feature:18&amp#27;[0m
+2026-04-13 20:00:47.430 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 403 with bad token | Run ID: 1776106847429_27
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist&amp#27;[0m                           &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExist()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request enrolment history with an invalid token&amp#27;[0m       &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestEnrolmentHistoryWithAnInvalidToken()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m403&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+2026-04-13 20:00:51.019 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d609de67001d49ef239
+2026-04-13 20:00:51.019 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 403 with bad token - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Enrol returns 404 for nonexistent course" classname="Enrolment Endpoints" time="1.756">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: Enrol returns 404 for nonexistent course         &amp#27;[90m# features/enrolments.feature:34&amp#27;[0m
+2026-04-13 20:01:03.224 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 404 for nonexistent course | Run ID: 1776106863224_30
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is registered and logged in&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aStudentIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI enrol in a nonexistent course&amp#27;[0m                     &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iEnrolInANonexistentCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainThatIsNotNull(java.lang.String)&amp#27;[0m
+2026-04-13 20:01:04.974 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 404 for nonexistent course - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Student can enrol in a course, slots decrease" classname="Enrolment Endpoints" time="4.828">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: Student can enrol in a course, slots decrease                        &amp#27;[90m# features/enrolments.feature:53&amp#27;[0m
+2026-04-13 20:01:08.708 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Student can enrol in a course, slots decrease | Run ID: 1776106868707_33
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student and a course exist with capacity &amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                           &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentAndACourseExistWithCapacity(int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe student enrols in the course&amp#27;[0m                                        &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theStudentEnrolsInTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"Enrolled successfully"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe available slots should be &amp#27;[0m&amp#27;[32m&amp#27;[1m4&amp#27;[0m                                          &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theAvailableSlotsShouldBe(int)&amp#27;[0m
+2026-04-13 20:01:13.525 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d769de67001d49ef27c
+2026-04-13 20:01:13.526 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Student can enrol in a course, slots decrease - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Cannot enrol in the same course twice" classname="Enrolment Endpoints" time="4.9">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: Cannot enrol in the same course twice                         &amp#27;[90m# features/enrolments.feature:60&amp#27;[0m
+2026-04-13 20:01:13.535 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Cannot enrol in the same course twice | Run ID: 1776106873534_34
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is enrolled in a course&amp#27;[0m                               &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentIsEnrolledInACourse()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe student enrols in the course&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theStudentEnrolsInTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m400&amp#27;[0m                           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"Already enrolled"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:18.426 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d7a9de67001d49ef290
+2026-04-13 20:01:18.427 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Cannot enrol in the same course twice - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Should return active enrolments" classname="Enrolment Endpoints" time="8.052">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: Should return active enrolments                                  &amp#27;[90m# features/enrolments.feature:68&amp#27;[0m
+2026-04-13 20:01:18.433 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return active enrolments | Run ID: 1776106878433_35
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is enrolled in a course&amp#27;[0m                                  &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentIsEnrolledInACourse()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request active enrolments for the student&amp#27;[0m                         &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestActiveEnrolmentsForTheStudent()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                              &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe active enrolments should contain the course with status &amp#27;[0m&amp#27;[32m&amp#27;[1m"active"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theActiveEnrolmentsShouldContainTheCourseWithStatus(java.lang.String)&amp#27;[0m
+2026-04-13 20:01:26.479 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d839de67001d49ef2a5
+2026-04-13 20:01:26.479 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return active enrolments - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Student drops course, slots restored" classname="Enrolment Endpoints" time="5.501">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: Student drops course, slots restored                                &amp#27;[90m# features/enrolments.feature:76&amp#27;[0m
+2026-04-13 20:01:26.485 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Student drops course, slots restored | Run ID: 1776106886485_36
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is enrolled in a course with capacity &amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                     &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentIsEnrolledInACourseWithCapacity(int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe student drops the course&amp#27;[0m                                           &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theStudentDropsTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"dropped successfully"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe available slots should be &amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                                         &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theAvailableSlotsShouldBe(int)&amp#27;[0m
+2026-04-13 20:01:31.979 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d879de67001d49ef2b9
+2026-04-13 20:01:31.979 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Student drops course, slots restored - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Drop returns 404 when no active enrolment" classname="Enrolment Endpoints" time="8.084">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: Drop returns 404 when no active enrolment        &amp#27;[90m# features/enrolments.feature:83&amp#27;[0m
+2026-04-13 20:01:31.988 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 404 when no active enrolment | Run ID: 1776106891988_37
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student has enrolled and dropped a course&amp#27;[0m        &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentHasEnrolledAndDroppedACourse()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe student drops the course&amp#27;[0m                        &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theStudentDropsTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m404&amp#27;[0m              &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"error"&amp#27;[0m&amp#27;[32m that is not null&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainThatIsNotNull(java.lang.String)&amp#27;[0m
+2026-04-13 20:01:40.064 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d8e9de67001d49ef2d5
+2026-04-13 20:01:40.065 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 404 when no active enrolment - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="History shows dropped enrolment record" classname="Enrolment Endpoints" time="5.568">
+    <system-out><![CDATA[
+@Enrolment
+Scenario: History shows dropped enrolment record               &amp#27;[90m# features/enrolments.feature:91&amp#27;[0m
+2026-04-13 20:01:40.072 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: History shows dropped enrolment record | Run ID: 1776106900072_38
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student has enrolled and dropped a course&amp#27;[0m            &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.aStudentHasEnrolledAndDroppedACourse()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request enrolment history for the student&amp#27;[0m             &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestEnrolmentHistoryForTheStudent()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe history should show the course with status &amp#27;[0m&amp#27;[32m&amp#27;[1m"dropped"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theHistoryShouldShowTheCourseWithStatus(java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe history should show the student username&amp#27;[0m             &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theHistoryShouldShowTheStudentUsername()&amp#27;[0m
+2026-04-13 20:01:45.637 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d959de67001d49ef301
+2026-04-13 20:01:45.637 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: History shows dropped enrolment record - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Server health check returns 200" classname="Status Endpoint" time="0.251">
+    <system-out><![CDATA[
+@Status
+Scenario: Server health check returns 200                               &amp#27;[90m# features/status.feature:4&amp#27;[0m
+2026-04-13 20:01:51.621 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Server health check returns 200 | Run ID: 1776106911621_45
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI send a GET request to the status endpoint&amp#27;[0m                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.iSendAGETRequestToTheStatusEndpoint()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                           &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"status"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Server is running"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:01:51.856 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Server health check returns 200 - PASSED
+]]></system-out>
+  </testcase>
+  <testcase name="Complete course enrollment lifecycle" classname="End-to-End User Journey" time="10.533">
+    <system-out><![CDATA[
+@UserJourney @E2E
+Scenario: Complete course enrollment lifecycle                                     &amp#27;[90m# features/user_journey.feature:4&amp#27;[0m
+2026-04-13 20:01:51.874 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Complete course enrollment lifecycle | Run ID: 1776106911874_46
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32man instructor is registered and logged in&amp#27;[0m                                  &amp#27;[90m# com.courseenrollment.steps.CommonSteps.anInstructorIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI create a course with title &amp#27;[0m&amp#27;[32m&amp#27;[1m"Journey Course"&amp#27;[0m&amp#27;[32m and capacity &amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCreateACourseWithTitleAndCapacity(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course added successfully"&amp#27;[0m   &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"newCourse.courseCode"&amp#27;[0m&amp#27;[32m equal to the course code&amp#27;[0m  &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theResponseShouldContainEqualToTheCourseCode(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI search for courses by the instructor username&amp#27;[0m                             &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iSearchForCoursesByTheInstructorUsername()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response body should not be empty&amp#27;[0m                                        &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseBodyShouldNotBeEmpty()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mall results should have the instructor username&amp#27;[0m                              &amp#27;[90m# com.courseenrollment.steps.CourseSteps.allResultsShouldHaveTheInstructorUsername()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI check availability for the current course code&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCheckAvailabilityForTheCurrentCourseCode()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe availability should show the correct course code&amp#27;[0m                         &amp#27;[90m# com.courseenrollment.steps.CourseSteps.theAvailabilityShouldShowTheCorrectCourseCode()&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"availableSlots"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInt(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mGiven &amp#27;[0m&amp#27;[32ma student is registered and logged in&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.aStudentIsRegisteredAndLoggedIn()&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe student enrols in the course&amp#27;[0m                                            &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theStudentEnrolsInTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m201&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"Enrolled successfully"&amp#27;[0m     &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI check availability for the current course code&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCheckAvailabilityForTheCurrentCourseCode()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"availableSlots"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m4&amp#27;[0m                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInt(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request active enrolments for the student&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestActiveEnrolmentsForTheStudent()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe active enrolments should contain the course with status &amp#27;[0m&amp#27;[32m&amp#27;[1m"active"&amp#27;[0m         &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theActiveEnrolmentsShouldContainTheCourseWithStatus(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mthe student drops the course&amp#27;[0m                                                &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theStudentDropsTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m containing &amp#27;[0m&amp#27;[32m&amp#27;[1m"dropped successfully"&amp#27;[0m      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainContaining(java.lang.String,java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI request enrolment history for the student&amp#27;[0m                                 &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.iRequestEnrolmentHistoryForTheStudent()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe history should show the course with status &amp#27;[0m&amp#27;[32m&amp#27;[1m"dropped"&amp#27;[0m                     &amp#27;[90m# com.courseenrollment.steps.EnrolmentSteps.theHistoryShouldShowTheCourseWithStatus(java.lang.String)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI check availability for the current course code&amp#27;[0m                            &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iCheckAvailabilityForTheCurrentCourseCode()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"availableSlots"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m5&amp#27;[0m                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualToInt(java.lang.String,int)&amp#27;[0m
+  &amp#27;[32mWhen &amp#27;[0m&amp#27;[32mI delete the course&amp#27;[0m                                                         &amp#27;[90m# com.courseenrollment.steps.CourseSteps.iDeleteTheCourse()&amp#27;[0m
+  &amp#27;[32mThen &amp#27;[0m&amp#27;[32mthe response status code should be &amp#27;[0m&amp#27;[32m&amp#27;[1m200&amp#27;[0m                                      &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseStatusCodeShouldBe(int)&amp#27;[0m
+  &amp#27;[32mAnd &amp#27;[0m&amp#27;[32mthe response should contain &amp#27;[0m&amp#27;[32m&amp#27;[1m"message"&amp#27;[0m&amp#27;[32m equal to &amp#27;[0m&amp#27;[32m&amp#27;[1m"Course deleted successfully"&amp#27;[0m &amp#27;[90m# com.courseenrollment.steps.CommonSteps.theResponseShouldContainEqualTo(java.lang.String,java.lang.String)&amp#27;[0m
+2026-04-13 20:02:02.403 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Complete course enrollment lifecycle - PASSED
+]]></system-out>
+  </testcase>
+</testsuite>

@@ -1,0 +1,233 @@
+2026-04-13 19:55:35.467 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return all courses | Run ID: 1776106534768_1
+2026-04-13 19:55:38.832 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return all courses - PASSED
+2026-04-13 19:55:38.863 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should create a new course | Run ID: 1776106538861_2
+2026-04-13 19:55:41.797 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c2d9de67001d49eeee1
+2026-04-13 19:55:41.797 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should create a new course - PASSED
+2026-04-13 19:55:41.807 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails when fields are missing | Run ID: 1776106541806_3
+2026-04-13 19:55:43.783 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails when fields are missing - PASSED
+2026-04-13 19:55:43.792 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails when start date is after end date | Run ID: 1776106543791_4
+2026-04-13 19:55:45.687 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails when start date is after end date - PASSED
+2026-04-13 19:55:45.697 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails with duplicate course code | Run ID: 1776106545697_5
+2026-04-13 19:55:48.519 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c339de67001d49eeef1
+2026-04-13 19:55:48.519 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails with duplicate course code - PASSED
+2026-04-13 19:55:48.533 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course returns 401 with no authentication | Run ID: 1776106548532_6
+2026-04-13 19:55:49.035 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course returns 401 with no authentication - PASSED
+2026-04-13 19:55:49.047 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course returns 403 with invalid token | Run ID: 1776106549046_7
+2026-04-13 19:55:49.260 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course returns 403 with invalid token - PASSED
+2026-04-13 19:55:49.270 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should find course by title | Run ID: 1776106549269_8
+2026-04-13 19:55:52.166 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c379de67001d49eeefb
+2026-04-13 19:55:52.167 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should find course by title - PASSED
+2026-04-13 19:55:52.176 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should find courses by instructor | Run ID: 1776106552176_9
+2026-04-13 19:55:59.385 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c3c9de67001d49eef12
+2026-04-13 19:55:59.386 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should find courses by instructor - PASSED
+2026-04-13 19:55:59.396 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Search returns empty for no match by title | Run ID: 1776106559395_10
+2026-04-13 19:56:00.039 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Search returns empty for no match by title - PASSED
+2026-04-13 19:56:00.047 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Search returns empty for no match by instructor | Run ID: 1776106560047_11
+2026-04-13 19:56:01.379 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Search returns empty for no match by instructor - PASSED
+2026-04-13 19:56:01.388 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return course availability | Run ID: 1776106561387_12
+2026-04-13 19:56:04.083 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c429de67001d49eef40
+2026-04-13 19:56:04.083 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return course availability - PASSED
+2026-04-13 19:56:04.093 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Availability returns 404 for nonexistent course | Run ID: 1776106564092_13
+2026-04-13 19:56:04.453 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Availability returns 404 for nonexistent course - PASSED
+2026-04-13 19:56:04.462 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should update course details | Run ID: 1776106564461_14
+2026-04-13 19:56:07.424 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c459de67001d49eef4e
+2026-04-13 19:56:07.425 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should update course details - PASSED
+2026-04-13 19:56:07.432 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should delete course successfully | Run ID: 1776106567432_15
+2026-04-13 19:56:09.808 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should delete course successfully - PASSED
+2026-04-13 19:56:09.816 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 401 without token | Run ID: 1776106569816_16
+2026-04-13 19:56:13.098 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c4c9de67001d49eef62
+2026-04-13 19:56:13.098 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 401 without token - PASSED
+2026-04-13 19:56:13.105 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 401 without token | Run ID: 1776106573105_17
+2026-04-13 19:56:16.718 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c4e9de67001d49eef6a
+2026-04-13 19:56:16.719 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 401 without token - PASSED
+2026-04-13 19:56:16.727 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 403 for different instructor | Run ID: 1776106576727_18
+2026-04-13 19:56:20.521 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c529de67001d49eef72
+2026-04-13 19:56:20.522 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 403 for different instructor - PASSED
+2026-04-13 19:56:20.530 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 403 for different instructor | Run ID: 1776106580529_19
+2026-04-13 19:56:24.374 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c569de67001d49eef7f
+2026-04-13 19:56:24.375 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 403 for different instructor - PASSED
+2026-04-13 19:56:24.382 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 404 for nonexistent course | Run ID: 1776106584382_20
+2026-04-13 19:56:26.064 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 404 for nonexistent course - PASSED
+2026-04-13 19:56:26.080 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 404 for nonexistent course | Run ID: 1776106586080_21
+2026-04-13 19:56:27.844 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 404 for nonexistent course - PASSED
+2026-04-13 19:56:27.844 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 401 without token | Run ID: 1776106587844_22
+2026-04-13 19:56:31.449 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c5d9de67001d49eef96
+2026-04-13 19:56:31.449 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 401 without token - PASSED
+2026-04-13 19:56:31.462 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 403 with invalid token | Run ID: 1776106591462_23
+2026-04-13 19:56:35.179 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c609de67001d49eefa2
+2026-04-13 19:56:35.181 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 403 with invalid token - PASSED
+2026-04-13 19:56:35.184 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 401 without token | Run ID: 1776106595184_24
+2026-04-13 19:56:41.166 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c649de67001d49eefae
+2026-04-13 19:56:41.166 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 401 without token - PASSED
+2026-04-13 19:56:41.174 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 403 with bad token | Run ID: 1776106601174_25
+2026-04-13 19:56:46.922 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c6b9de67001d49eefba
+2026-04-13 19:56:46.922 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 403 with bad token - PASSED
+2026-04-13 19:56:46.938 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 401 without token | Run ID: 1776106606938_26
+2026-04-13 19:56:50.631 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c709de67001d49eefc7
+2026-04-13 19:56:50.633 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 401 without token - PASSED
+2026-04-13 19:56:50.640 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 403 with bad token | Run ID: 1776106610640_27
+2026-04-13 19:56:54.275 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c749de67001d49eefd3
+2026-04-13 19:56:54.275 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 403 with bad token - PASSED
+2026-04-13 19:56:54.296 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 401 without token | Run ID: 1776106614296_28
+2026-04-13 19:57:01.905 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c779de67001d49eefdf
+2026-04-13 19:57:01.905 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 401 without token - PASSED
+2026-04-13 19:57:01.910 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 403 with bad token | Run ID: 1776106621910_29
+2026-04-13 19:57:06.556 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c7f9de67001d49eeff2
+2026-04-13 19:57:06.556 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 403 with bad token - PASSED
+2026-04-13 19:57:06.577 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 404 for nonexistent course | Run ID: 1776106626576_30
+2026-04-13 19:57:09.461 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 404 for nonexistent course - PASSED
+2026-04-13 19:57:09.470 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 404 for nonexistent user | Run ID: 1776106629470_31
+2026-04-13 19:57:12.366 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 404 for nonexistent user - PASSED
+2026-04-13 19:57:12.372 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 404 for nonexistent user | Run ID: 1776106632372_32
+2026-04-13 19:57:15.160 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 404 for nonexistent user - PASSED
+2026-04-13 19:57:15.167 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Student can enrol in a course, slots decrease | Run ID: 1776106635167_33
+2026-04-13 19:57:20.887 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c8c9de67001d49ef016
+2026-04-13 19:57:20.887 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Student can enrol in a course, slots decrease - PASSED
+2026-04-13 19:57:20.890 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Cannot enrol in the same course twice | Run ID: 1776106640890_34
+2026-04-13 19:57:26.737 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c929de67001d49ef029
+2026-04-13 19:57:26.737 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Cannot enrol in the same course twice - PASSED
+2026-04-13 19:57:26.753 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return active enrolments | Run ID: 1776106646753_35
+2026-04-13 19:57:33.739 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3c989de67001d49ef03e
+2026-04-13 19:57:33.739 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return active enrolments - PASSED
+2026-04-13 19:57:33.748 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Student drops course, slots restored | Run ID: 1776106653748_36
+2026-04-13 19:57:41.235 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3ca09de67001d49ef052
+2026-04-13 19:57:41.236 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Student drops course, slots restored - PASSED
+2026-04-13 19:57:41.245 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 404 when no active enrolment | Run ID: 1776106661245_37
+2026-04-13 19:57:46.624 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3ca69de67001d49ef06b
+2026-04-13 19:57:46.624 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 404 when no active enrolment - PASSED
+2026-04-13 19:57:46.631 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: History shows dropped enrolment record | Run ID: 1776106666631_38
+2026-04-13 19:57:52.188 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3cac9de67001d49ef084
+2026-04-13 19:57:52.188 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: History shows dropped enrolment record - PASSED
+2026-04-13 19:57:52.204 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor can log in with valid credentials | Run ID: 1776106672204_39
+2026-04-13 19:57:53.498 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor can log in with valid credentials - PASSED
+2026-04-13 19:57:53.503 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student can log in with valid credentials | Run ID: 1776106673503_40
+2026-04-13 19:57:54.807 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student can log in with valid credentials - PASSED
+2026-04-13 19:57:54.821 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor login fails with wrong password | Run ID: 1776106674821_41
+2026-04-13 19:57:56.211 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor login fails with wrong password - PASSED
+2026-04-13 19:57:56.222 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student login fails with wrong password | Run ID: 1776106676211_42
+2026-04-13 19:57:57.503 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student login fails with wrong password - PASSED
+2026-04-13 19:57:57.515 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor login fails with nonexistent user | Run ID: 1776106677515_43
+2026-04-13 19:57:57.879 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor login fails with nonexistent user - PASSED
+2026-04-13 19:57:57.894 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student login fails with nonexistent user | Run ID: 1776106677894_44
+2026-04-13 19:57:58.233 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student login fails with nonexistent user - PASSED
+2026-04-13 19:57:58.244 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Server health check returns 200 | Run ID: 1776106678244_45
+2026-04-13 19:57:58.480 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Server health check returns 200 - PASSED
+2026-04-13 19:57:58.487 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Complete course enrollment lifecycle | Run ID: 1776106678487_46
+2026-04-13 19:58:01.998 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3cb89de67001d49ef0b1
+2026-04-13 19:58:01.998 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Complete course enrollment lifecycle - FAILED
+2026-04-13 19:59:27.215 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return all courses | Run ID: 1776106766590_1
+2026-04-13 19:59:31.477 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return all courses - PASSED
+2026-04-13 19:59:31.507 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should create a new course | Run ID: 1776106771504_2
+2026-04-13 19:59:35.242 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d169de67001d49ef119
+2026-04-13 19:59:35.242 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should create a new course - PASSED
+2026-04-13 19:59:35.255 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails when fields are missing | Run ID: 1776106775254_3
+2026-04-13 19:59:37.068 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails when fields are missing - PASSED
+2026-04-13 19:59:37.080 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails when start date is after end date | Run ID: 1776106777079_4
+2026-04-13 19:59:38.734 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails when start date is after end date - PASSED
+2026-04-13 19:59:38.745 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course fails with duplicate course code | Run ID: 1776106778744_5
+2026-04-13 19:59:42.065 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d1d9de67001d49ef13a
+2026-04-13 19:59:42.065 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course fails with duplicate course code - PASSED
+2026-04-13 19:59:42.079 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course returns 401 with no authentication | Run ID: 1776106782079_6
+2026-04-13 19:59:42.300 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course returns 401 with no authentication - PASSED
+2026-04-13 19:59:42.305 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Create course returns 403 with invalid token | Run ID: 1776106782305_7
+2026-04-13 19:59:42.863 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Create course returns 403 with invalid token - PASSED
+2026-04-13 19:59:42.871 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should find course by title | Run ID: 1776106782870_8
+2026-04-13 19:59:46.217 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d219de67001d49ef151
+2026-04-13 19:59:46.217 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should find course by title - PASSED
+2026-04-13 19:59:46.227 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should find courses by instructor | Run ID: 1776106786226_9
+2026-04-13 19:59:49.041 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d239de67001d49ef162
+2026-04-13 19:59:49.041 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should find courses by instructor - PASSED
+2026-04-13 19:59:49.055 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Search returns empty for no match by title | Run ID: 1776106789054_10
+2026-04-13 19:59:49.410 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Search returns empty for no match by title - PASSED
+2026-04-13 19:59:49.417 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Search returns empty for no match by instructor | Run ID: 1776106789417_11
+2026-04-13 19:59:49.757 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Search returns empty for no match by instructor - PASSED
+2026-04-13 19:59:49.762 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return course availability | Run ID: 1776106789762_12
+2026-04-13 19:59:52.983 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d279de67001d49ef17d
+2026-04-13 19:59:52.984 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return course availability - PASSED
+2026-04-13 19:59:52.995 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Availability returns 404 for nonexistent course | Run ID: 1776106792994_13
+2026-04-13 19:59:53.335 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Availability returns 404 for nonexistent course - PASSED
+2026-04-13 19:59:53.335 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should update course details | Run ID: 1776106793335_14
+2026-04-13 19:59:56.361 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d2a9de67001d49ef194
+2026-04-13 19:59:56.361 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should update course details - PASSED
+2026-04-13 19:59:56.371 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should delete course successfully | Run ID: 1776106796370_15
+2026-04-13 19:59:59.052 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should delete course successfully - PASSED
+2026-04-13 19:59:59.060 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 401 without token | Run ID: 1776106799060_16
+2026-04-13 20:00:02.421 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d309de67001d49ef1ac
+2026-04-13 20:00:02.421 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 401 without token - PASSED
+2026-04-13 20:00:02.430 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 401 without token | Run ID: 1776106802430_17
+2026-04-13 20:00:05.040 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d339de67001d49ef1b5
+2026-04-13 20:00:05.040 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 401 without token - PASSED
+2026-04-13 20:00:05.048 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 403 for different instructor | Run ID: 1776106805048_18
+2026-04-13 20:00:09.602 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d369de67001d49ef1be
+2026-04-13 20:00:09.602 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 403 for different instructor - PASSED
+2026-04-13 20:00:09.610 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 403 for different instructor | Run ID: 1776106809610_19
+2026-04-13 20:00:14.226 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d3b9de67001d49ef1d1
+2026-04-13 20:00:14.227 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 403 for different instructor - PASSED
+2026-04-13 20:00:14.235 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Update returns 404 for nonexistent course | Run ID: 1776106814234_20
+2026-04-13 20:00:17.453 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Update returns 404 for nonexistent course - PASSED
+2026-04-13 20:00:17.460 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Delete returns 404 for nonexistent course | Run ID: 1776106817460_21
+2026-04-13 20:00:19.339 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Delete returns 404 for nonexistent course - PASSED
+2026-04-13 20:00:19.356 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 401 without token | Run ID: 1776106819355_22
+2026-04-13 20:00:25.331 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d469de67001d49ef1fd
+2026-04-13 20:00:25.331 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 401 without token - PASSED
+2026-04-13 20:00:25.339 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 403 with invalid token | Run ID: 1776106825339_23
+2026-04-13 20:00:33.109 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d4d9de67001d49ef209
+2026-04-13 20:00:33.109 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 403 with invalid token - PASSED
+2026-04-13 20:00:33.118 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 401 without token | Run ID: 1776106833118_24
+2026-04-13 20:00:36.690 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d529de67001d49ef215
+2026-04-13 20:00:36.690 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 401 without token - PASSED
+2026-04-13 20:00:36.705 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 403 with bad token | Run ID: 1776106836704_25
+2026-04-13 20:00:42.375 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d569de67001d49ef221
+2026-04-13 20:00:42.375 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 403 with bad token - PASSED
+2026-04-13 20:00:42.385 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 401 without token | Run ID: 1776106842383_26
+2026-04-13 20:00:47.419 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d5d9de67001d49ef22d
+2026-04-13 20:00:47.421 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 401 without token - PASSED
+2026-04-13 20:00:47.430 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 403 with bad token | Run ID: 1776106847429_27
+2026-04-13 20:00:51.019 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d609de67001d49ef239
+2026-04-13 20:00:51.019 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 403 with bad token - PASSED
+2026-04-13 20:00:51.026 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 401 without token | Run ID: 1776106851026_28
+2026-04-13 20:00:58.503 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d669de67001d49ef245
+2026-04-13 20:00:58.504 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 401 without token - PASSED
+2026-04-13 20:00:58.513 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 403 with bad token | Run ID: 1776106858513_29
+2026-04-13 20:01:03.216 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d6c9de67001d49ef257
+2026-04-13 20:01:03.216 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 403 with bad token - PASSED
+2026-04-13 20:01:03.224 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrol returns 404 for nonexistent course | Run ID: 1776106863224_30
+2026-04-13 20:01:04.974 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrol returns 404 for nonexistent course - PASSED
+2026-04-13 20:01:04.981 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Active enrolments returns 404 for nonexistent user | Run ID: 1776106864981_31
+2026-04-13 20:01:06.782 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Active enrolments returns 404 for nonexistent user - PASSED
+2026-04-13 20:01:06.792 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Enrolment history returns 404 for nonexistent user | Run ID: 1776106866789_32
+2026-04-13 20:01:08.698 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Enrolment history returns 404 for nonexistent user - PASSED
+2026-04-13 20:01:08.708 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Student can enrol in a course, slots decrease | Run ID: 1776106868707_33
+2026-04-13 20:01:13.525 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d769de67001d49ef27c
+2026-04-13 20:01:13.526 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Student can enrol in a course, slots decrease - PASSED
+2026-04-13 20:01:13.535 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Cannot enrol in the same course twice | Run ID: 1776106873534_34
+2026-04-13 20:01:18.426 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d7a9de67001d49ef290
+2026-04-13 20:01:18.427 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Cannot enrol in the same course twice - PASSED
+2026-04-13 20:01:18.433 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Should return active enrolments | Run ID: 1776106878433_35
+2026-04-13 20:01:26.479 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d839de67001d49ef2a5
+2026-04-13 20:01:26.479 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Should return active enrolments - PASSED
+2026-04-13 20:01:26.485 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Student drops course, slots restored | Run ID: 1776106886485_36
+2026-04-13 20:01:31.979 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d879de67001d49ef2b9
+2026-04-13 20:01:31.979 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Student drops course, slots restored - PASSED
+2026-04-13 20:01:31.988 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Drop returns 404 when no active enrolment | Run ID: 1776106891988_37
+2026-04-13 20:01:40.064 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d8e9de67001d49ef2d5
+2026-04-13 20:01:40.065 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Drop returns 404 when no active enrolment - PASSED
+2026-04-13 20:01:40.072 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: History shows dropped enrolment record | Run ID: 1776106900072_38
+2026-04-13 20:01:45.637 [main] INFO  com.courseenrollment.steps.Hooks - Cleaned up course: 69dd3d959de67001d49ef301
+2026-04-13 20:01:45.637 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: History shows dropped enrolment record - PASSED
+2026-04-13 20:01:45.648 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor can log in with valid credentials | Run ID: 1776106905648_39
+2026-04-13 20:01:46.994 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor can log in with valid credentials - PASSED
+2026-04-13 20:01:47.001 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student can log in with valid credentials | Run ID: 1776106907001_40
+2026-04-13 20:01:48.301 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student can log in with valid credentials - PASSED
+2026-04-13 20:01:48.305 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor login fails with wrong password | Run ID: 1776106908305_41
+2026-04-13 20:01:49.638 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor login fails with wrong password - PASSED
+2026-04-13 20:01:49.638 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student login fails with wrong password | Run ID: 1776106909638_42
+2026-04-13 20:01:50.915 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student login fails with wrong password - PASSED
+2026-04-13 20:01:50.915 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: instructor login fails with nonexistent user | Run ID: 1776106910915_43
+2026-04-13 20:01:51.270 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: instructor login fails with nonexistent user - PASSED
+2026-04-13 20:01:51.279 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: student login fails with nonexistent user | Run ID: 1776106911277_44
+2026-04-13 20:01:51.614 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: student login fails with nonexistent user - PASSED
+2026-04-13 20:01:51.621 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Server health check returns 200 | Run ID: 1776106911621_45
+2026-04-13 20:01:51.856 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Server health check returns 200 - PASSED
+2026-04-13 20:01:51.874 [main] INFO  com.courseenrollment.steps.Hooks - Starting scenario: Complete course enrollment lifecycle | Run ID: 1776106911874_46
+2026-04-13 20:02:02.403 [main] INFO  com.courseenrollment.steps.Hooks - Finished scenario: Complete course enrollment lifecycle - PASSED

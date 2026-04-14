@@ -1,0 +1,717 @@
+﻿{
+    "openapi":  "3.0.0",
+    "info":  {
+                 "title":  "API for Course Enrollment System",
+                 "version":  "1.0.0",
+                 "description":  "\n## Introduction\n\nThe Course Enrollment System API facilitates operations to browse, enrol in, and complete courses.\n\n## Business Requirement\n\nUpon successful login, students will receive an authorisation token. This token is required for all enrolment-related endpoints. A new token is provided on each login and expires after 60 minutes. The Course Enrollment API provides functionality to search courses by title, category, or instructor, as well as checking course availability.\n\nThe service also offers the ability to enrol in and drop courses, view enrolment history, and track completion status.\n\nTo enrol in or drop a course, students must authenticate using their token, ensuring that only registered and logged-in users can carry out these actions.\n\nInstructors manage the course catalog and mark students as complete. Instructors must authenticate using their own token.\n\n## TASK\n\nAs a Test Engineer, write automated tests to verify the Course Enrollment API against the requirements below.\n\nYour tests must cover:\n\n- **User journey:** at least one end-to-end flow from the business requirement above\n- **Course endpoints:** A seperate tests to cover create, delete, search all, search by title, and check availability \n\n**Important Guidelines**\n1. **Programming language:** Please use latest Java\n2. **Include assertions:** Make sure to add checks to verify the results of each test case.\n3. **API Responsiveness** The initial request to the API may take some time but subsequent requests are responsive. Please don\u0027t perform any Non Functional tests such as performance or security tests.\n"
+             },
+    "servers":  [
+                    {
+                        "url":  "https://courseenrollmentapimanagementsystem.onrender.com",
+                        "description":  "Production server"
+                    }
+                ],
+    "tags":  [
+                 {
+                     "name":  "Status",
+                     "description":  "Server health check"
+                 },
+                 {
+                     "name":  "Instructors",
+                     "description":  "Instructor login into the API"
+                 },
+                 {
+                     "name":  "Students",
+                     "description":  "Student login into the API"
+                 },
+                 {
+                     "name":  "Courses",
+                     "description":  "Browse and search courses (all users). Add and delete courses (instructors only)"
+                 },
+                 {
+                     "name":  "Enrolments",
+                     "description":  "Enrol, drop, complete and view history"
+                 }
+             ],
+    "components":  {
+                       "securitySchemes":  {
+                                               "bearerAuth":  {
+                                                                  "type":  "http",
+                                                                  "scheme":  "bearer",
+                                                                  "bearerFormat":  "JWT"
+                                                              }
+                                           }
+                   },
+    "paths":  {
+                  "/courses":  {
+                                   "post":  {
+                                                "summary":  "Add a new course to the catalog",
+                                                "tags":  [
+                                                             "Courses"
+                                                         ],
+                                                "security":  [
+                                                                 {
+                                                                     "bearerAuth":  [
+
+                                                                                    ]
+                                                                 }
+                                                             ],
+                                                "requestBody":  {
+                                                                    "required":  true,
+                                                                    "content":  {
+                                                                                    "application/json":  {
+                                                                                                             "schema":  {
+                                                                                                                            "type":  "object",
+                                                                                                                            "required":  [
+                                                                                                                                             "title",
+                                                                                                                                             "instructor",
+                                                                                                                                             "courseCode",
+                                                                                                                                             "category",
+                                                                                                                                             "totalCapacity",
+                                                                                                                                             "startDate",
+                                                                                                                                             "endDate"
+                                                                                                                                         ],
+                                                                                                                            "properties":  {
+                                                                                                                                               "title":  {
+                                                                                                                                                             "type":  "string",
+                                                                                                                                                             "example":  "Introduction to Java"
+                                                                                                                                                         },
+                                                                                                                                               "instructor":  {
+                                                                                                                                                                  "type":  "string",
+                                                                                                                                                                  "example":  "instructor01"
+                                                                                                                                                              },
+                                                                                                                                               "courseCode":  {
+                                                                                                                                                                  "type":  "string",
+                                                                                                                                                                  "example":  "JAVA101"
+                                                                                                                                                              },
+                                                                                                                                               "category":  {
+                                                                                                                                                                "type":  "string",
+                                                                                                                                                                "example":  "Programming"
+                                                                                                                                                            },
+                                                                                                                                               "totalCapacity":  {
+                                                                                                                                                                     "type":  "integer",
+                                                                                                                                                                     "example":  30
+                                                                                                                                                                 },
+                                                                                                                                               "startDate":  {
+                                                                                                                                                                 "type":  "string",
+                                                                                                                                                                 "format":  "date",
+                                                                                                                                                                 "example":  "2026-03-01"
+                                                                                                                                                             },
+                                                                                                                                               "endDate":  {
+                                                                                                                                                               "type":  "string",
+                                                                                                                                                               "format":  "date",
+                                                                                                                                                               "example":  "2026-06-01"
+                                                                                                                                                           }
+                                                                                                                                           }
+                                                                                                                        }
+                                                                                                         }
+                                                                                }
+                                                                },
+                                                "responses":  {
+                                                                  "201":  {
+                                                                              "description":  "Course added successfully"
+                                                                          },
+                                                                  "400":  {
+                                                                              "description":  "- All fields are required\n- startDate must be before endDate\n- Course code already exists\n"
+                                                                          },
+                                                                  "401":  {
+                                                                              "description":  "No token provided"
+                                                                          },
+                                                                  "403":  {
+                                                                              "description":  "Failed to authenticate token"
+                                                                          },
+                                                                  "500":  {
+                                                                              "description":  "Internal server error"
+                                                                          }
+                                                              }
+                                            }
+                               },
+                  "/courses/{id}":  {
+                                        "put":  {
+                                                    "summary":  "Update course details",
+                                                    "tags":  [
+                                                                 "Courses"
+                                                             ],
+                                                    "security":  [
+                                                                     {
+                                                                         "bearerAuth":  [
+
+                                                                                        ]
+                                                                     }
+                                                                 ],
+                                                    "parameters":  [
+                                                                       {
+                                                                           "in":  "path",
+                                                                           "name":  "id",
+                                                                           "required":  true,
+                                                                           "description":  "MongoDB ID of the course to update",
+                                                                           "schema":  {
+                                                                                          "type":  "string"
+                                                                                      }
+                                                                       }
+                                                                   ],
+                                                    "requestBody":  {
+                                                                        "required":  true,
+                                                                        "content":  {
+                                                                                        "application/json":  {
+                                                                                                                 "schema":  {
+                                                                                                                                "type":  "object",
+                                                                                                                                "properties":  {
+                                                                                                                                                   "title":  {
+                                                                                                                                                                 "type":  "string"
+                                                                                                                                                             },
+                                                                                                                                                   "totalCapacity":  {
+                                                                                                                                                                         "type":  "integer"
+                                                                                                                                                                     },
+                                                                                                                                                   "availableSlots":  {
+                                                                                                                                                                          "type":  "integer"
+                                                                                                                                                                      },
+                                                                                                                                                   "endDate":  {
+                                                                                                                                                                   "type":  "string",
+                                                                                                                                                                   "format":  "date"
+                                                                                                                                                               }
+                                                                                                                                               }
+                                                                                                                            }
+                                                                                                             }
+                                                                                    }
+                                                                    },
+                                                    "responses":  {
+                                                                      "200":  {
+                                                                                  "description":  "Course updated successfully"
+                                                                              },
+                                                                      "400":  {
+                                                                                  "description":  "Error updating course"
+                                                                              },
+                                                                      "401":  {
+                                                                                  "description":  "No token provided"
+                                                                              },
+                                                                      "403":  {
+                                                                                  "description":  "Failed to authenticate token"
+                                                                              },
+                                                                      "404":  {
+                                                                                  "description":  "Course not found"
+                                                                              }
+                                                                  }
+                                                },
+                                        "delete":  {
+                                                       "summary":  "Delete a course by ID",
+                                                       "tags":  [
+                                                                    "Courses"
+                                                                ],
+                                                       "security":  [
+                                                                        {
+                                                                            "bearerAuth":  [
+
+                                                                                           ]
+                                                                        }
+                                                                    ],
+                                                       "parameters":  [
+                                                                          {
+                                                                              "in":  "path",
+                                                                              "name":  "id",
+                                                                              "required":  true,
+                                                                              "description":  "MongoDB ID of the course to delete",
+                                                                              "schema":  {
+                                                                                             "type":  "string"
+                                                                                         }
+                                                                          }
+                                                                      ],
+                                                       "responses":  {
+                                                                         "200":  {
+                                                                                     "description":  "Course deleted successfully"
+                                                                                 },
+                                                                         "400":  {
+                                                                                     "description":  "Error deleting course"
+                                                                                 },
+                                                                         "401":  {
+                                                                                     "description":  "No token provided"
+                                                                                 },
+                                                                         "403":  {
+                                                                                     "description":  "Not an instructor token, or course belongs to a different instructor"
+                                                                                 },
+                                                                         "404":  {
+                                                                                     "description":  "Course not found"
+                                                                                 }
+                                                                     }
+                                                   }
+                                    },
+                  "/courses/all":  {
+                                       "get":  {
+                                                   "summary":  "Show all courses in the catalog",
+                                                   "tags":  [
+                                                                "Courses"
+                                                            ],
+                                                   "responses":  {
+                                                                     "200":  {
+                                                                                 "description":  "List of all courses retrieved successfully"
+                                                                             },
+                                                                     "500":  {
+                                                                                 "description":  "Error fetching courses"
+                                                                             }
+                                                                 }
+                                               }
+                                   },
+                  "/courses/title/{title}":  {
+                                                 "get":  {
+                                                             "summary":  "Search courses by title",
+                                                             "tags":  [
+                                                                          "Courses"
+                                                                      ],
+                                                             "security":  [
+                                                                              {
+                                                                                  "bearerAuth":  [
+
+                                                                                                 ]
+                                                                              }
+                                                                          ],
+                                                             "parameters":  [
+                                                                                {
+                                                                                    "in":  "path",
+                                                                                    "name":  "title",
+                                                                                    "required":  true,
+                                                                                    "description":  "Title or partial title to search for (case-insensitive)",
+                                                                                    "schema":  {
+                                                                                                   "type":  "string",
+                                                                                                   "example":  "Java"
+                                                                                               }
+                                                                                }
+                                                                            ],
+                                                             "responses":  {
+                                                                               "200":  {
+                                                                                           "description":  "List of courses matching the title"
+                                                                                       },
+                                                                               "400":  {
+                                                                                           "description":  "Error fetching courses"
+                                                                                       }
+                                                                           }
+                                                         }
+                                             },
+                  "/courses/instructor/{instructor}":  {
+                                                           "get":  {
+                                                                       "summary":  "Show all courses by a specific instructor",
+                                                                       "tags":  [
+                                                                                    "Courses"
+                                                                                ],
+                                                                       "parameters":  [
+                                                                                          {
+                                                                                              "in":  "path",
+                                                                                              "name":  "instructor",
+                                                                                              "required":  true,
+                                                                                              "description":  "Instructor username to search by (case-insensitive)",
+                                                                                              "schema":  {
+                                                                                                             "type":  "string",
+                                                                                                             "example":  "instructor01"
+                                                                                                         }
+                                                                                          }
+                                                                                      ],
+                                                                       "responses":  {
+                                                                                         "200":  {
+                                                                                                     "description":  "List of courses by the instructor"
+                                                                                                 },
+                                                                                         "400":  {
+                                                                                                     "description":  "Error fetching courses"
+                                                                                                 }
+                                                                                     }
+                                                                   }
+                                                       },
+                  "/courses/availability/{courseCode}":  {
+                                                             "get":  {
+                                                                         "summary":  "Check available slots for a course by course code",
+                                                                         "tags":  [
+                                                                                      "Courses"
+                                                                                  ],
+                                                                         "parameters":  [
+                                                                                            {
+                                                                                                "in":  "path",
+                                                                                                "name":  "courseCode",
+                                                                                                "required":  true,
+                                                                                                "description":  "Unique course code to check availability for",
+                                                                                                "schema":  {
+                                                                                                               "type":  "string",
+                                                                                                               "example":  "JAVA101"
+                                                                                                           }
+                                                                                            }
+                                                                                        ],
+                                                                         "responses":  {
+                                                                                           "200":  {
+                                                                                                       "description":  "Availability information for the course",
+                                                                                                       "content":  {
+                                                                                                                       "application/json":  {
+                                                                                                                                                "schema":  {
+                                                                                                                                                               "type":  "object",
+                                                                                                                                                               "properties":  {
+                                                                                                                                                                                  "courseCode":  {
+                                                                                                                                                                                                     "type":  "string"
+                                                                                                                                                                                                 },
+                                                                                                                                                                                  "title":  {
+                                                                                                                                                                                                "type":  "string"
+                                                                                                                                                                                            },
+                                                                                                                                                                                  "availableSlots":  {
+                                                                                                                                                                                                         "oneOf":  " "
+                                                                                                                                                                                                     }
+                                                                                                                                                                              }
+                                                                                                                                                           }
+                                                                                                                                            }
+                                                                                                                   }
+                                                                                                   },
+                                                                                           "404":  {
+                                                                                                       "description":  "Course not found"
+                                                                                                   },
+                                                                                           "500":  {
+                                                                                                       "description":  "Error fetching course availability"
+                                                                                                   }
+                                                                                       }
+                                                                     }
+                                                         },
+                  "/enrolments/enrol":  {
+                                            "post":  {
+                                                         "summary":  "Enrol a student in a course",
+                                                         "tags":  [
+                                                                      "Enrolments"
+                                                                  ],
+                                                         "security":  [
+                                                                          {
+                                                                              "bearerAuth":  [
+
+                                                                                             ]
+                                                                          }
+                                                                      ],
+                                                         "requestBody":  {
+                                                                             "required":  true,
+                                                                             "content":  {
+                                                                                             "application/json":  {
+                                                                                                                      "schema":  {
+                                                                                                                                     "type":  "object",
+                                                                                                                                     "required":  [
+                                                                                                                                                      "username",
+                                                                                                                                                      "courseCode"
+                                                                                                                                                  ],
+                                                                                                                                     "properties":  {
+                                                                                                                                                        "username":  {
+                                                                                                                                                                         "type":  "string",
+                                                                                                                                                                         "example":  "student01"
+                                                                                                                                                                     },
+                                                                                                                                                        "courseCode":  {
+                                                                                                                                                                           "type":  "string",
+                                                                                                                                                                           "example":  "JAVA101"
+                                                                                                                                                                       }
+                                                                                                                                                    }
+                                                                                                                                 }
+                                                                                                                  }
+                                                                                         }
+                                                                         },
+                                                         "responses":  {
+                                                                           "201":  {
+                                                                                       "description":  "Enrolled successfully — availableSlots decremented by 1"
+                                                                                   },
+                                                                           "400":  {
+                                                                                       "description":  "- Course is full\n- Already enrolled in this course\n"
+                                                                                   },
+                                                                           "401":  {
+                                                                                       "description":  "No token provided"
+                                                                                   },
+                                                                           "403":  {
+                                                                                       "description":  "Failed to authenticate token"
+                                                                                   },
+                                                                           "404":  {
+                                                                                       "description":  "User does not exist or Course not found"
+                                                                                   },
+                                                                           "500":  {
+                                                                                       "description":  "Error enrolling in course"
+                                                                                   }
+                                                                       }
+                                                     }
+                                        },
+                  "/enrolments/drop":  {
+                                           "post":  {
+                                                        "summary":  "Drop an active course enrolment",
+                                                        "tags":  [
+                                                                     "Enrolments"
+                                                                 ],
+                                                        "security":  [
+                                                                         {
+                                                                             "bearerAuth":  [
+
+                                                                                            ]
+                                                                         }
+                                                                     ],
+                                                        "requestBody":  {
+                                                                            "required":  true,
+                                                                            "content":  {
+                                                                                            "application/json":  {
+                                                                                                                     "schema":  {
+                                                                                                                                    "type":  "object",
+                                                                                                                                    "required":  [
+                                                                                                                                                     "username",
+                                                                                                                                                     "courseCode"
+                                                                                                                                                 ],
+                                                                                                                                    "properties":  {
+                                                                                                                                                       "username":  {
+                                                                                                                                                                        "type":  "string",
+                                                                                                                                                                        "example":  "student01"
+                                                                                                                                                                    },
+                                                                                                                                                       "courseCode":  {
+                                                                                                                                                                          "type":  "string",
+                                                                                                                                                                          "example":  "JAVA101"
+                                                                                                                                                                      }
+                                                                                                                                                   }
+                                                                                                                                }
+                                                                                                                 }
+                                                                                        }
+                                                                        },
+                                                        "responses":  {
+                                                                          "200":  {
+                                                                                      "description":  "Course dropped successfully — status set to dropped, availableSlots incremented by 1"
+                                                                                  },
+                                                                          "401":  {
+                                                                                      "description":  "No token provided"
+                                                                                  },
+                                                                          "403":  {
+                                                                                      "description":  "Failed to authenticate token"
+                                                                                  },
+                                                                          "404":  {
+                                                                                      "description":  "User does not exist or No active enrolment found for this course"
+                                                                                  },
+                                                                          "500":  {
+                                                                                      "description":  "Error dropping course"
+                                                                                  }
+                                                                      }
+                                                    }
+                                       },
+                  "/enrolments/history":  {
+                                              "post":  {
+                                                           "summary":  "View full enrolment history for a student",
+                                                           "tags":  [
+                                                                        "Enrolments"
+                                                                    ],
+                                                           "security":  [
+                                                                            {
+                                                                                "bearerAuth":  [
+
+                                                                                               ]
+                                                                            }
+                                                                        ],
+                                                           "requestBody":  {
+                                                                               "required":  true,
+                                                                               "content":  {
+                                                                                               "application/json":  {
+                                                                                                                        "schema":  {
+                                                                                                                                       "type":  "object",
+                                                                                                                                       "required":  [
+                                                                                                                                                        "username"
+                                                                                                                                                    ],
+                                                                                                                                       "properties":  {
+                                                                                                                                                          "username":  {
+                                                                                                                                                                           "type":  "string",
+                                                                                                                                                                           "example":  "student01"
+                                                                                                                                                                       }
+                                                                                                                                                      }
+                                                                                                                                   }
+                                                                                                                    }
+                                                                                           }
+                                                                           },
+                                                           "responses":  {
+                                                                             "200":  {
+                                                                                         "description":  "Enrolment history retrieved successfully — includes active, completed and dropped records"
+                                                                                     },
+                                                                             "401":  {
+                                                                                         "description":  "No token provided"
+                                                                                     },
+                                                                             "403":  {
+                                                                                         "description":  "Failed to authenticate token"
+                                                                                     },
+                                                                             "404":  {
+                                                                                         "description":  "User does not exist"
+                                                                                     },
+                                                                             "500":  {
+                                                                                         "description":  "Error fetching enrolment history"
+                                                                                     }
+                                                                         }
+                                                       }
+                                          },
+                  "/enrolments/active":  {
+                                             "post":  {
+                                                          "summary":  "View active enrolments for a student",
+                                                          "tags":  [
+                                                                       "Enrolments"
+                                                                   ],
+                                                          "security":  [
+                                                                           {
+                                                                               "bearerAuth":  [
+
+                                                                                              ]
+                                                                           }
+                                                                       ],
+                                                          "requestBody":  {
+                                                                              "required":  true,
+                                                                              "content":  {
+                                                                                              "application/json":  {
+                                                                                                                       "schema":  {
+                                                                                                                                      "type":  "object",
+                                                                                                                                      "required":  [
+                                                                                                                                                       "username"
+                                                                                                                                                   ],
+                                                                                                                                      "properties":  {
+                                                                                                                                                         "username":  {
+                                                                                                                                                                          "type":  "string",
+                                                                                                                                                                          "example":  "student01"
+                                                                                                                                                                      }
+                                                                                                                                                     }
+                                                                                                                                  }
+                                                                                                                   }
+                                                                                          }
+                                                                          },
+                                                          "responses":  {
+                                                                            "200":  {
+                                                                                        "description":  "Active enrolments retrieved successfully"
+                                                                                    },
+                                                                            "401":  {
+                                                                                        "description":  "No token provided"
+                                                                                    },
+                                                                            "403":  {
+                                                                                        "description":  "Failed to authenticate token"
+                                                                                    },
+                                                                            "404":  {
+                                                                                        "description":  "User does not exist"
+                                                                                    },
+                                                                            "500":  {
+                                                                                        "description":  "Error fetching active enrolments"
+                                                                                    }
+                                                                        }
+                                                      }
+                                         },
+                  "/instructor/login":  {
+                                            "post":  {
+                                                         "summary":  "Sign in as an instructor to manage courses and mark completions",
+                                                         "tags":  [
+                                                                      "Instructors"
+                                                                  ],
+                                                         "requestBody":  {
+                                                                             "required":  true,
+                                                                             "content":  {
+                                                                                             "application/json":  {
+                                                                                                                      "schema":  {
+                                                                                                                                     "type":  "object",
+                                                                                                                                     "required":  [
+                                                                                                                                                      "username",
+                                                                                                                                                      "password"
+                                                                                                                                                  ],
+                                                                                                                                     "properties":  {
+                                                                                                                                                        "username":  {
+                                                                                                                                                                         "type":  "string",
+                                                                                                                                                                         "example":  "instructor01",
+                                                                                                                                                                         "description":  "The auto-generated username returned at registration"
+                                                                                                                                                                     },
+                                                                                                                                                        "password":  {
+                                                                                                                                                                         "type":  "string",
+                                                                                                                                                                         "example":  "password123"
+                                                                                                                                                                     }
+                                                                                                                                                    }
+                                                                                                                                 }
+                                                                                                                  }
+                                                                                         }
+                                                                         },
+                                                         "responses":  {
+                                                                           "200":  {
+                                                                                       "description":  "Login successful",
+                                                                                       "content":  {
+                                                                                                       "application/json":  {
+                                                                                                                                "schema":  {
+                                                                                                                                               "type":  "object",
+                                                                                                                                               "properties":  {
+                                                                                                                                                                  "token":  {
+                                                                                                                                                                                "type":  "string"
+                                                                                                                                                                            }
+                                                                                                                                                              }
+                                                                                                                                           }
+                                                                                                                            }
+                                                                                                   }
+                                                                                   },
+                                                                           "401":  {
+                                                                                       "description":  "Invalid credentials"
+                                                                                   },
+                                                                           "500":  {
+                                                                                       "description":  "Internal server error"
+                                                                                   }
+                                                                       }
+                                                     }
+                                        },
+                  "/status":  {
+                                  "get":  {
+                                              "summary":  "Health check — confirms the server is running",
+                                              "tags":  [
+                                                           "Status"
+                                                       ],
+                                              "responses":  {
+                                                                "200":  {
+                                                                            "description":  "Server is running",
+                                                                            "content":  {
+                                                                                            "application/json":  {
+                                                                                                                     "schema":  {
+                                                                                                                                    "type":  "object",
+                                                                                                                                    "properties":  {
+                                                                                                                                                       "status":  {
+                                                                                                                                                                      "type":  "string",
+                                                                                                                                                                      "example":  "Server is running"
+                                                                                                                                                                  }
+                                                                                                                                                   }
+                                                                                                                                }
+                                                                                                                 }
+                                                                                        }
+                                                                        }
+                                                            }
+                                          }
+                              },
+                  "/student/login":  {
+                                         "post":  {
+                                                      "summary":  "Sign in as a student to enrol in courses",
+                                                      "tags":  [
+                                                                   "Students"
+                                                               ],
+                                                      "requestBody":  {
+                                                                          "required":  true,
+                                                                          "content":  {
+                                                                                          "application/json":  {
+                                                                                                                   "schema":  {
+                                                                                                                                  "type":  "object",
+                                                                                                                                  "properties":  {
+                                                                                                                                                     "username":  {
+                                                                                                                                                                      "type":  "string",
+                                                                                                                                                                      "example":  "student01"
+                                                                                                                                                                  },
+                                                                                                                                                     "password":  {
+                                                                                                                                                                      "type":  "string",
+                                                                                                                                                                      "example":  "password123"
+                                                                                                                                                                  }
+                                                                                                                                                 }
+                                                                                                                              }
+                                                                                                               }
+                                                                                      }
+                                                                      },
+                                                      "responses":  {
+                                                                        "200":  {
+                                                                                    "description":  "Login successful",
+                                                                                    "content":  {
+                                                                                                    "application/json":  {
+                                                                                                                             "schema":  {
+                                                                                                                                            "type":  "object",
+                                                                                                                                            "properties":  {
+                                                                                                                                                               "token":  {
+                                                                                                                                                                             "type":  "string"
+                                                                                                                                                                         }
+                                                                                                                                                           }
+                                                                                                                                        }
+                                                                                                                         }
+                                                                                                }
+                                                                                },
+                                                                        "401":  {
+                                                                                    "description":  "Invalid credentials"
+                                                                                },
+                                                                        "500":  {
+                                                                                    "description":  "Internal server error"
+                                                                                }
+                                                                    }
+                                                  }
+                                     }
+              }
+}
